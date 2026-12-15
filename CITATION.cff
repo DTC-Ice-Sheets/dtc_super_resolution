@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "DTC-IS Super Resolution"
+abstract: >-
+  The dtc_super_resolution module is a sub-component of the Digital Twin
+  Component for Ice Sheets (DTC-IS), an ESA-funded, EO-driven digital twin
+  project. It leverages super-resolution modelling techniques to enhance the
+  monitoring and prediction of surface climate conditions over Greenland and
+  Antarctica.
+authors:
+  - given-names: Stef
+    family-names: Lhermitte
+    affiliation: KU Leuven
+    email: stef.lhermitte@kuleuven.be
+  - name: "DTC-IS consortium"
+    email: support@dtc-ice-sheets.org
+    website: "https://dtc-ice-sheets.org/"
+license: MIT
+repository-code: "https://github.com/DTC-Ice-Sheets/dtc_super_resolution"
+url: "https://dtc-ice-sheets.github.io/dtc_super_resolution/"
+keywords:
+  - ice sheets
+  - digital twin
+  - super-resolution
+  - surface climate
+  - Greenland
+  - Antarctica
+  - earth observation
