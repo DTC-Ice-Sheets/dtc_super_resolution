@@ -8,7 +8,7 @@ version = "0.1.2"
 description = "A DTC-IS module that leverages super-resolution modeling techniques to enhance the monitoring and prediction of surface climate conditions over Greenland and Antarctica."
 authors = [
     "Stef Lhermitte <stef.lhermitte@kuleuven.be>",
-    "Earthwave Ltd <info@earthwave.co.uk>",
+    "DTC-IS consortium <support@dtc-ice-sheets.org>",
 ]
 license = "MIT"
 readme = "README.md"
